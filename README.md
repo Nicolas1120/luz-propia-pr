@@ -5,6 +5,9 @@ Proyecto final del curso **COMP2051 – Web Dev Client-Side (Front-End)**, Inter
 
 **Autor/a:** Alexis Joel Espaillat Feliciano
 
+- **Repositorio:** https://github.com/Nicolas1120/luz-propia-pr
+- **Sitio publicado:** https://nicolas1120.github.io/luz-propia-pr/
+
 ## Tema, propósito y audiencia
 
 - **Tema:** defender la energía solar con baterías en hogares y comunidades para tener una luz más confiable después de los huracanes.
@@ -43,7 +46,7 @@ y visita http://localhost:8000.
 
 1. Sube el contenido de esta carpeta a la raíz del repositorio (rama `main`).
 2. En GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-3. Espera uno o dos minutos. La página quedará en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/`.
+3. Espera uno o dos minutos. La página está publicada en https://nicolas1120.github.io/luz-propia-pr/
 
 ## Accesibilidad
 
