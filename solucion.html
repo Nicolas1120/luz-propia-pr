@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La solución: solar con baterías | Luz Propia PR</title>
+  <meta name="description" content="Nuestra propuesta: energía solar con baterías en hogares, sistemas comunitarios y metas claras. Incluye juego de mito o realidad y preguntas frecuentes.">
+  <meta name="theme-color" content="#0b2545">
+  <meta property="og:title" content="La solución: solar con baterías | Luz Propia PR">
+  <meta property="og:description" content="Nuestra propuesta: energía solar con baterías en hogares, sistemas comunitarios y metas claras. Incluye juego de mito o realidad y preguntas frecuentes.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PR">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar la página (evita parpadeo) */
+    (function () {
+      document.documentElement.classList.add("con-js");
+      try {
+        var t = localStorage.getItem("lp-tema");
+        if (t) document.documentElement.setAttribute("data-tema", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="marca" href="index.html" aria-label="Luz Propia PR, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Luz Propia PR</span>
+      </a>
+      <nav aria-label="Navegación principal" class="herramientas">
+        <ul class="menu" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="problema.html">El problema</a></li>
+        <li><a href="solucion.html" aria-current="page">La solución</a></li>
+        <li><a href="actua.html">Actúa</a></li>
+        <li><a href="fuentes.html">Fuentes</a></li>
+        </ul>
+        <button type="button" class="btn-icono" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro" title="Cambiar entre modo claro y oscuro">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="cabecera-pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / La solución</p>
+        <h1>Energía propia, cerca de la gente</h1>
+        <p>Cuando la energía se produce y se guarda más cerca de donde se usa, un solo fallo no apaga a todo un país.</p>
+      </div>
+    </div>
+
+    <section class="seccion" aria-labelledby="titulo-propuestas">
+      <div class="contenedor">
+        <p class="etiqueta">Lo que proponemos</p>
+        <h2 id="titulo-propuestas">Tres pilares</h2>
+        <div class="rejilla rejilla--3">
+          <article class="tarjeta aparece">
+            <div class="tarjeta__icono" aria-hidden="true">☀️</div>
+            <h3>1. Solar con batería en cada hogar posible</h3>
+            <p>Los paneles producen energía de día y la batería la guarda para la noche o para cuando se cae la red. Pedimos que se facilite el acceso, sobre todo a familias de bajos ingresos y a personas que dependen de equipos eléctricos.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <div class="tarjeta__icono" aria-hidden="true">🏘️</div>
+            <h3>2. Sistemas comunitarios</h3>
+            <p>La política pública reconoce los sistemas comunitarios como una forma de energía renovable distribuida. Proponemos priorizarlos en escuelas, centros comunitarios y zonas que tardan más en recuperarse.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <div class="tarjeta__icono" aria-hidden="true">📊</div>
+            <h3>3. Metas medibles y transparencia</h3>
+            <p>Pedimos metas intermedias claras hacia el 100&nbsp;% de 2050 y un informe público y fácil de entender sobre cuánto avanzamos cada año.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--noche" id="mito-realidad" aria-labelledby="titulo-quiz">
+      <div class="contenedor">
+        <p class="etiqueta">Pon a prueba lo que sabes</p>
+        <h2 id="titulo-quiz">¿Mito o realidad?</h2>
+        <p class="lead">Contesta las cuatro preguntas. Al final te decimos cuántas acertaste.</p>
+        <div id="quiz" class="quiz">
+          <noscript><p>Este juego necesita JavaScript. Mientras tanto puedes leer las respuestas en la página de <a href="fuentes.html">Fuentes</a>.</p></noscript>
+        </div>
+        <p class="quiz__marcador" id="quiz-marcador" aria-live="polite"></p>
+        <p><button type="button" class="boton boton--borde" id="quiz-reiniciar" hidden>Jugar otra vez</button></p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-faq">
+      <div class="contenedor" style="max-width:820px">
+        <p class="etiqueta">Preguntas frecuentes</p>
+        <h2 id="titulo-faq">Lo que mucha gente se pregunta</h2>
+        <details>
+          <summary>¿Para qué sirve la batería si ya tengo paneles solares?</summary>
+          <div><p>Los paneles producen energía solo cuando hay sol. La batería guarda parte de esa energía para usarla de noche o cuando falla la red. Un sistema que solo está conectado a la red y no tiene batería normalmente se apaga durante un apagón por seguridad de quienes trabajan en las líneas.</p></div>
+        </details>
+        <details>
+          <summary>¿Esto significa que no debemos tener red eléctrica?</summary>
+          <div><p>No. La propuesta es que la red sea más fuerte y menos dependiente de unos pocos puntos. Los sistemas en hogares y comunidades ayudan a que, si una parte falla, no se caiga todo.</p></div>
+        </details>
+        <details>
+          <summary>¿Y las personas que no pueden pagar un sistema?</summary>
+          <div><p>Justamente por eso proponemos sistemas comunitarios y programas de acceso que prioricen a las familias que más lo necesitan. La energía limpia no debe ser un lujo.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué dice la ley hoy sobre la energía renovable?</summary>
+          <div><p>La Ley 17-2019 estableció metas de energía renovable de 40&nbsp;% en 2025, 60&nbsp;% en 2040 y 100&nbsp;% en 2050. La Ley 1-2025 eliminó las metas intermedias, pero mantuvo la de 100&nbsp;% en 2050. Puedes verlo en las <a href="fuentes.html#fuentes-lista">fuentes</a>.</p></div>
+        </details>
+        <details>
+          <summary>¿Esta página es de algún partido o empresa?</summary>
+          <div><p>No. Es un proyecto estudiantil sin fines de lucro, no vende nada y no está afiliado a ningún partido ni a ninguna compañía.</p></div>
+        </details>
+        <p style="margin-top:2rem"><a class="boton" href="actua.html">Pasar a la acción</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <h2>Luz Propia PR</h2>
+          <p>Una página de incidencia para defender energía solar con baterías, en hogares y comunidades de Puerto Rico, y una luz más confiable para todos.</p>
+          <p>Proyecto académico del curso COMP2051 (Web Dev Client-Side), Inter American University of Puerto Rico. Autor/a: <strong>Alexis Joel Espaillat Feliciano</strong>.</p>
+        </div>
+        <div>
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema.html">El problema</a></li>
+            <li><a href="solucion.html">La solución</a></li>
+            <li><a href="actua.html">Actúa</a></li>
+            <li><a href="fuentes.html">Fuentes y acerca del proyecto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Para actuar ya</h2>
+          <ul>
+            <li><a href="actua.html#compromiso">Hacer mi compromiso</a></li>
+            <li><a href="actua.html#calculadora">Calcular mi batería</a></li>
+            <li><a href="actua.html#contactos">Contactar a las autoridades</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie__legal">© <span id="anio">2026</span> Luz Propia PR. Proyecto estudiantil sin fines de lucro y sin afiliación partidista. La información proviene de las fuentes oficiales y de prensa que se listan en la página de <a href="fuentes.html">Fuentes</a>.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="arriba" id="btn-arriba" aria-label="Volver al inicio de la página"><span aria-hidden="true">↑</span></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/efectos.js" defer></script>
+  <script src="js/quiz.js" defer></script>
+</body>
+</html>

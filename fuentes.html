@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fuentes y acerca del proyecto | Luz Propia PR</title>
+  <meta name="description" content="Fuentes oficiales y de prensa utilizadas en Luz Propia PR, explicación del propósito del proyecto, la audiencia y la declaración de accesibilidad.">
+  <meta name="theme-color" content="#0b2545">
+  <meta property="og:title" content="Fuentes y acerca del proyecto | Luz Propia PR">
+  <meta property="og:description" content="Fuentes oficiales y de prensa utilizadas en Luz Propia PR, explicación del propósito del proyecto, la audiencia y la declaración de accesibilidad.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PR">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar la página (evita parpadeo) */
+    (function () {
+      document.documentElement.classList.add("con-js");
+      try {
+        var t = localStorage.getItem("lp-tema");
+        if (t) document.documentElement.setAttribute("data-tema", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="marca" href="index.html" aria-label="Luz Propia PR, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Luz Propia PR</span>
+      </a>
+      <nav aria-label="Navegación principal" class="herramientas">
+        <ul class="menu" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="problema.html">El problema</a></li>
+        <li><a href="solucion.html">La solución</a></li>
+        <li><a href="actua.html">Actúa</a></li>
+        <li><a href="fuentes.html" aria-current="page">Fuentes</a></li>
+        </ul>
+        <button type="button" class="btn-icono" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro" title="Cambiar entre modo claro y oscuro">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="cabecera-pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Fuentes y acerca del proyecto</p>
+        <h1>Fuentes y acerca del proyecto</h1>
+        <p>Una página de incidencia tiene que decir de dónde saca sus datos. Aquí están.</p>
+      </div>
+    </div>
+
+    <section class="seccion" id="fuentes-lista" aria-labelledby="titulo-fuentes">
+      <div class="contenedor" style="max-width:860px">
+        <h2 id="titulo-fuentes">Fuentes consultadas</h2>
+        <ol>
+          <li><a href="https://www.energy.pr.gov/en/transformation" target="_blank" rel="noopener noreferrer">Negociado de Energía de Puerto Rico: Transformation</a>. Resume la Ley 17-2019 y sus metas (40&nbsp;% en 2025, 60&nbsp;% en 2040 y 100&nbsp;% en 2050; eficiencia energética de 30&nbsp;% en 2040).</li>
+          <li><a href="https://oipc.pr.gov/energia/otros-temas-energeticos/" target="_blank" rel="noopener noreferrer">Oficina Independiente de Protección al Consumidor: Otros temas energéticos</a>. Define la energía renovable distribuida e indica que los sistemas comunitarios se consideran energía renovable distribuida a nivel residencial.</li>
+          <li><a href="https://energia.pr.gov/wp-content/uploads/sites/7/2025/05/20250521-MI20250001-Resolution.pdf" target="_blank" rel="noopener noreferrer">Negociado de Energía: Resolución NEPR-MI-2025-0001 (21 de mayo de 2025)</a>. Explica que la Ley 1-2025 eliminó las metas intermedias de 2025 y 2040 y mantuvo la de 100&nbsp;% en 2050.</li>
+          <li><a href="https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260331-MI20200015-2026-Annual-Compliance-Report.pdf" target="_blank" rel="noopener noreferrer">LUMA Energy: 2026 Renewable Energy Portfolio Compliance Report (31 de marzo de 2026)</a>. Indica que actualmente no hay un requisito anual de cartera renovable aplicable y que la meta de 2050 se mantiene.</li>
+          <li><a href="https://www.nhc.noaa.gov/data/tcr/AL072022_Fiona.pdf" target="_blank" rel="noopener noreferrer">NOAA, Centro Nacional de Huracanes: Informe del huracán Fiona (2023)</a>. Indica que toda la isla (unos 1.5 millones de clientes) perdió el servicio eléctrico y que más de 760,000 clientes tuvieron interrupciones en el servicio de agua.</li>
+          <li><a href="https://www.energy.gov/documents/hurricane-fiona-doe-situation-update-1" target="_blank" rel="noopener noreferrer">Departamento de Energía de EE. UU.: Reporte de situación sobre Fiona, actualización 1 (19 de septiembre de 2022)</a>. Describe el apagón en toda la isla del 18 de septiembre de 2022.</li>
+          <li><a href="https://www.reuters.com/world/us/hurricane-fiona-barrels-toward-puerto-rico-with-heavy-winds-rain-2022-09-18/" target="_blank" rel="noopener noreferrer">Reuters: Hurricane Fiona swamps Puerto Rico, knocking out power to island (18 de septiembre de 2022)</a>. Describe a María como el mayor apagón de la historia de Estados Unidos. Puede requerir suscripción.</li>
+        </ol>
+        <p class="aviso">Los datos de la calculadora son estimados educativos y no sustituyen la evaluación de una compañía instaladora certificada. Si encuentras un error o un enlace que ya no funciona, avísanos para corregirlo.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alt" id="acerca" aria-labelledby="titulo-acerca">
+      <div class="contenedor rejilla rejilla--2" style="align-items:start">
+        <div>
+          <h2 id="titulo-acerca">Acerca del proyecto</h2>
+          <h3>Propósito</h3>
+          <p>Luz Propia PR es una <em>advocacy web page</em>: una página para informar, persuadir y movilizar. Queremos que más personas conozcan la alternativa de energía solar con baterías y que pidan metas claras y acceso justo.</p>
+          <h3>Audiencia</h3>
+          <p>Residentes de Puerto Rico de 18 a 45 años que han vivido apagones, y las familias de comunidades que tardan más en recuperarse después de los huracanes.</p>
+        </div>
+        <div>
+          <h2>Accesibilidad</h2>
+          <p>Esta página usa HTML semántico, enlace para saltar al contenido, textos alternativos, contraste de color alto, navegación con teclado, modo oscuro y respeta la preferencia de menos movimiento. Si algo no funciona para ti, cuéntanos para mejorarlo.</p>
+          <h3>Tecnología</h3>
+          <p>HTML5, CSS3 y JavaScript sin librerías externas ni rastreadores. Publicada como sitio estático.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <h2>Luz Propia PR</h2>
+          <p>Una página de incidencia para defender energía solar con baterías, en hogares y comunidades de Puerto Rico, y una luz más confiable para todos.</p>
+          <p>Proyecto académico del curso COMP2051 (Web Dev Client-Side), Inter American University of Puerto Rico. Autor/a: <strong>Alexis Joel Espaillat Feliciano</strong>.</p>
+        </div>
+        <div>
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema.html">El problema</a></li>
+            <li><a href="solucion.html">La solución</a></li>
+            <li><a href="actua.html">Actúa</a></li>
+            <li><a href="fuentes.html">Fuentes y acerca del proyecto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Para actuar ya</h2>
+          <ul>
+            <li><a href="actua.html#compromiso">Hacer mi compromiso</a></li>
+            <li><a href="actua.html#calculadora">Calcular mi batería</a></li>
+            <li><a href="actua.html#contactos">Contactar a las autoridades</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie__legal">© <span id="anio">2026</span> Luz Propia PR. Proyecto estudiantil sin fines de lucro y sin afiliación partidista. La información proviene de las fuentes oficiales y de prensa que se listan en la página de <a href="fuentes.html">Fuentes</a>.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="arriba" id="btn-arriba" aria-label="Volver al inicio de la página"><span aria-hidden="true">↑</span></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/efectos.js" defer></script>
+</body>
+</html>

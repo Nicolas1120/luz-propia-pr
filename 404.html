@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página no encontrada | Luz Propia PR</title>
+  <meta name="description" content="La página que buscas no existe. Vuelve al inicio de Luz Propia PR.">
+  <meta name="theme-color" content="#0b2545">
+  <meta property="og:title" content="Página no encontrada | Luz Propia PR">
+  <meta property="og:description" content="La página que buscas no existe. Vuelve al inicio de Luz Propia PR.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PR">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar la página (evita parpadeo) */
+    (function () {
+      document.documentElement.classList.add("con-js");
+      try {
+        var t = localStorage.getItem("lp-tema");
+        if (t) document.documentElement.setAttribute("data-tema", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="marca" href="index.html" aria-label="Luz Propia PR, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Luz Propia PR</span>
+      </a>
+      <nav aria-label="Navegación principal" class="herramientas">
+        <ul class="menu" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="problema.html">El problema</a></li>
+        <li><a href="solucion.html">La solución</a></li>
+        <li><a href="actua.html">Actúa</a></li>
+        <li><a href="fuentes.html">Fuentes</a></li>
+        </ul>
+        <button type="button" class="btn-icono" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro" title="Cambiar entre modo claro y oscuro">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion">
+      <div class="contenedor" style="text-align:center;max-width:640px">
+        <p class="dato" aria-hidden="true">404</p>
+        <h1>Esta página se quedó sin luz</h1>
+        <p class="lead" style="margin-inline:auto">No encontramos lo que buscas, pero puedes volver al inicio y seguir explorando.</p>
+        <p><a class="boton" href="index.html">Volver al inicio</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <h2>Luz Propia PR</h2>
+          <p>Una página de incidencia para defender energía solar con baterías, en hogares y comunidades de Puerto Rico, y una luz más confiable para todos.</p>
+          <p>Proyecto académico del curso COMP2051 (Web Dev Client-Side), Inter American University of Puerto Rico. Autor/a: <strong>Alexis Joel Espaillat Feliciano</strong>.</p>
+        </div>
+        <div>
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema.html">El problema</a></li>
+            <li><a href="solucion.html">La solución</a></li>
+            <li><a href="actua.html">Actúa</a></li>
+            <li><a href="fuentes.html">Fuentes y acerca del proyecto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Para actuar ya</h2>
+          <ul>
+            <li><a href="actua.html#compromiso">Hacer mi compromiso</a></li>
+            <li><a href="actua.html#calculadora">Calcular mi batería</a></li>
+            <li><a href="actua.html#contactos">Contactar a las autoridades</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie__legal">© <span id="anio">2026</span> Luz Propia PR. Proyecto estudiantil sin fines de lucro y sin afiliación partidista. La información proviene de las fuentes oficiales y de prensa que se listan en la página de <a href="fuentes.html">Fuentes</a>.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="arriba" id="btn-arriba" aria-label="Volver al inicio de la página"><span aria-hidden="true">↑</span></button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

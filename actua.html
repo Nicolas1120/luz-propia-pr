@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Actúa: compromiso, calculadora y contactos | Luz Propia PR</title>
+  <meta name="description" content="Haz tu compromiso por la energía solar con baterías, calcula cuánta batería necesitas, redacta un mensaje para tus representantes y comparte la causa.">
+  <meta name="theme-color" content="#0b2545">
+  <meta property="og:title" content="Actúa: compromiso, calculadora y contactos | Luz Propia PR">
+  <meta property="og:description" content="Haz tu compromiso por la energía solar con baterías, calcula cuánta batería necesitas, redacta un mensaje para tus representantes y comparte la causa.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PR">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar la página (evita parpadeo) */
+    (function () {
+      document.documentElement.classList.add("con-js");
+      try {
+        var t = localStorage.getItem("lp-tema");
+        if (t) document.documentElement.setAttribute("data-tema", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="marca" href="index.html" aria-label="Luz Propia PR, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Luz Propia PR</span>
+      </a>
+      <nav aria-label="Navegación principal" class="herramientas">
+        <ul class="menu" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="problema.html">El problema</a></li>
+        <li><a href="solucion.html">La solución</a></li>
+        <li><a href="actua.html" aria-current="page">Actúa</a></li>
+        <li><a href="fuentes.html">Fuentes</a></li>
+        </ul>
+        <button type="button" class="btn-icono" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro" title="Cambiar entre modo claro y oscuro">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="cabecera-pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Actúa</p>
+        <h1>Ahora te toca a ti</h1>
+        <p>Cuatro formas de pasar de la información a la acción. Puedes hacer una o las cuatro.</p>
+      </div>
+    </div>
+
+    <section class="seccion" id="compromiso" aria-labelledby="titulo-compromiso">
+      <div class="contenedor rejilla rejilla--2" style="align-items:start">
+        <div>
+          <p class="etiqueta">1. Compromiso</p>
+          <h2 id="titulo-compromiso">Me comprometo con una luz más confiable</h2>
+          <p>Al hacer tu compromiso dices públicamente que apoyas la energía solar con baterías, las metas claras hacia el 100&nbsp;% renovable y el acceso para las comunidades que más lo necesitan.</p>
+          <p class="aviso"><strong>Importante:</strong> este es un proyecto académico. Tu compromiso se guarda solo en este navegador y no se envía a ningún servidor. Para que cuente ante las autoridades, usa también el mensaje y los contactos de más abajo.</p>
+        </div>
+        <div>
+          <form id="form-compromiso" class="formulario tarjeta" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="given-name" required minlength="2" aria-describedby="err-nombre">
+              <p class="error" id="err-nombre" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" autocomplete="email" required aria-describedby="ayuda-correo err-correo">
+              <p class="ayuda" id="ayuda-correo">Solo se usa para validar el formulario; no se guarda.</p>
+              <p class="error" id="err-correo" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="municipio">Municipio</label>
+              <select id="municipio" name="municipio" required aria-describedby="err-municipio">
+                <option value="">Selecciona tu municipio</option>
+              <option value="Adjuntas">Adjuntas</option>
+              <option value="Aguada">Aguada</option>
+              <option value="Aguadilla">Aguadilla</option>
+              <option value="Aguas Buenas">Aguas Buenas</option>
+              <option value="Aibonito">Aibonito</option>
+              <option value="Añasco">Añasco</option>
+              <option value="Arecibo">Arecibo</option>
+              <option value="Arroyo">Arroyo</option>
+              <option value="Barceloneta">Barceloneta</option>
+              <option value="Barranquitas">Barranquitas</option>
+              <option value="Bayamón">Bayamón</option>
+              <option value="Cabo Rojo">Cabo Rojo</option>
+              <option value="Caguas">Caguas</option>
+              <option value="Camuy">Camuy</option>
+              <option value="Canóvanas">Canóvanas</option>
+              <option value="Carolina">Carolina</option>
+              <option value="Cataño">Cataño</option>
+              <option value="Cayey">Cayey</option>
+              <option value="Ceiba">Ceiba</option>
+              <option value="Ciales">Ciales</option>
+              <option value="Cidra">Cidra</option>
+              <option value="Coamo">Coamo</option>
+              <option value="Comerío">Comerío</option>
+              <option value="Corozal">Corozal</option>
+              <option value="Culebra">Culebra</option>
+              <option value="Dorado">Dorado</option>
+              <option value="Fajardo">Fajardo</option>
+              <option value="Florida">Florida</option>
+              <option value="Guánica">Guánica</option>
+              <option value="Guayama">Guayama</option>
+              <option value="Guayanilla">Guayanilla</option>
+              <option value="Guaynabo">Guaynabo</option>
+              <option value="Gurabo">Gurabo</option>
+              <option value="Hatillo">Hatillo</option>
+              <option value="Hormigueros">Hormigueros</option>
+              <option value="Humacao">Humacao</option>
+              <option value="Isabela">Isabela</option>
+              <option value="Jayuya">Jayuya</option>
+              <option value="Juana Díaz">Juana Díaz</option>
+              <option value="Juncos">Juncos</option>
+              <option value="Lajas">Lajas</option>
+              <option value="Lares">Lares</option>
+              <option value="Las Marías">Las Marías</option>
+              <option value="Las Piedras">Las Piedras</option>
+              <option value="Loíza">Loíza</option>
+              <option value="Luquillo">Luquillo</option>
+              <option value="Manatí">Manatí</option>
+              <option value="Maricao">Maricao</option>
+              <option value="Maunabo">Maunabo</option>
+              <option value="Mayagüez">Mayagüez</option>
+              <option value="Moca">Moca</option>
+              <option value="Morovis">Morovis</option>
+              <option value="Naguabo">Naguabo</option>
+              <option value="Naranjito">Naranjito</option>
+              <option value="Orocovis">Orocovis</option>
+              <option value="Patillas">Patillas</option>
+              <option value="Peñuelas">Peñuelas</option>
+              <option value="Ponce">Ponce</option>
+              <option value="Quebradillas">Quebradillas</option>
+              <option value="Rincón">Rincón</option>
+              <option value="Río Grande">Río Grande</option>
+              <option value="Sabana Grande">Sabana Grande</option>
+              <option value="Salinas">Salinas</option>
+              <option value="San Germán">San Germán</option>
+              <option value="San Juan">San Juan</option>
+              <option value="San Lorenzo">San Lorenzo</option>
+              <option value="San Sebastián">San Sebastián</option>
+              <option value="Santa Isabel">Santa Isabel</option>
+              <option value="Toa Alta">Toa Alta</option>
+              <option value="Toa Baja">Toa Baja</option>
+              <option value="Trujillo Alto">Trujillo Alto</option>
+              <option value="Utuado">Utuado</option>
+              <option value="Vega Alta">Vega Alta</option>
+              <option value="Vega Baja">Vega Baja</option>
+              <option value="Vieques">Vieques</option>
+              <option value="Villalba">Villalba</option>
+              <option value="Yabucoa">Yabucoa</option>
+              <option value="Yauco">Yauco</option>
+              </select>
+              <p class="error" id="err-municipio" aria-live="polite"></p>
+            </div>
+            <div class="campo campo--check">
+              <input type="checkbox" id="acepto" name="acepto" required aria-describedby="err-acepto">
+              <div>
+                <label for="acepto">Apoyo la energía solar con baterías en hogares y comunidades y las metas claras hacia el 100&nbsp;% de energía renovable en Puerto Rico.</label>
+                <p class="error" id="err-acepto" aria-live="polite"></p>
+              </div>
+            </div>
+            <button type="submit" class="boton">Firmar mi compromiso</button>
+          </form>
+          <div class="confirmacion" id="confirmacion" role="status" hidden>
+            <h3 id="conf-titulo">¡Gracias!</h3>
+            <p id="conf-texto"></p>
+            <p><button type="button" class="boton boton--borde" id="btn-compartir-conf">Compartir mi compromiso</button></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alt" id="mensaje" aria-labelledby="titulo-mensaje">
+      <div class="contenedor rejilla rejilla--2" style="align-items:start">
+        <div>
+          <p class="etiqueta">2. Mensaje</p>
+          <h2 id="titulo-mensaje">Escríbele a tu representante</h2>
+          <p>Un mensaje corto y respetuoso de una persona de su distrito pesa más de lo que parece. Elige el tono, edita el texto y cópialo para enviarlo por correo o por las redes del legislador.</p>
+          <div class="campo" style="margin-bottom:1rem">
+            <label for="destino">¿A quién va dirigido?</label>
+            <select id="destino">
+              <option value="Representante o Senador(a)">Representante o senador(a) de mi distrito</option>
+              <option value="Negociado de Energía de Puerto Rico">Negociado de Energía de Puerto Rico</option>
+            </select>
+          </div>
+        </div>
+        <div class="formulario">
+          <div class="campo">
+            <label for="texto-mensaje">Tu mensaje (puedes editarlo)</label>
+            <textarea id="texto-mensaje" rows="10"></textarea>
+          </div>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+            <button type="button" class="boton" id="btn-copiar">Copiar mensaje</button>
+            <button type="button" class="boton boton--borde" style="color:var(--texto)" id="btn-regenerar">Restablecer texto</button>
+          </div>
+          <p class="ayuda" id="estado-copiar" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="calculadora" aria-labelledby="titulo-calc">
+      <div class="contenedor">
+        <p class="etiqueta">3. Calculadora</p>
+        <h2 id="titulo-calc">¿Cuánta batería necesito para un apagón?</h2>
+        <p class="lead">Escribe la potencia en vatios (W) y las horas reales de uso al día de cada equipo. Los valores iniciales son ejemplos aproximados: revisa la etiqueta de tus equipos para mayor exactitud.</p>
+        <form id="form-calc" class="formulario" novalidate>
+          <div class="tabla-wrap">
+            <table>
+              <caption>Equipos esenciales durante un apagón</caption>
+              <thead>
+                <tr><th scope="col">Usar</th><th scope="col">Equipo</th><th scope="col">Potencia (W)</th><th scope="col">Horas al día</th></tr>
+              </thead>
+              <tbody id="tabla-equipos">
+                <tr data-id="nevera"><td><input type="checkbox" id="u-nevera" checked aria-label="Incluir nevera"></td><th scope="row"><label for="w-nevera">Nevera</label></th><td><input type="number" id="w-nevera" min="0" max="5000" step="1" value="150"></td><td><input type="number" id="h-nevera" min="0" max="24" step="0.5" value="8" aria-label="Horas al día de la nevera"></td></tr>
+                <tr data-id="luces"><td><input type="checkbox" id="u-luces" checked aria-label="Incluir luces LED"></td><th scope="row"><label for="w-luces">Luces LED</label></th><td><input type="number" id="w-luces" min="0" max="5000" step="1" value="40"></td><td><input type="number" id="h-luces" min="0" max="24" step="0.5" value="5" aria-label="Horas al día de las luces"></td></tr>
+                <tr data-id="abanico"><td><input type="checkbox" id="u-abanico" checked aria-label="Incluir abanico"></td><th scope="row"><label for="w-abanico">Abanico</label></th><td><input type="number" id="w-abanico" min="0" max="5000" step="1" value="50"></td><td><input type="number" id="h-abanico" min="0" max="24" step="0.5" value="10" aria-label="Horas al día del abanico"></td></tr>
+                <tr data-id="celulares"><td><input type="checkbox" id="u-celulares" checked aria-label="Incluir celulares y router"></td><th scope="row"><label for="w-celulares">Celulares y router de internet</label></th><td><input type="number" id="w-celulares" min="0" max="5000" step="1" value="30"></td><td><input type="number" id="h-celulares" min="0" max="24" step="0.5" value="12" aria-label="Horas al día de celulares y router"></td></tr>
+                <tr data-id="tv"><td><input type="checkbox" id="u-tv" aria-label="Incluir televisor"></td><th scope="row"><label for="w-tv">Televisor</label></th><td><input type="number" id="w-tv" min="0" max="5000" step="1" value="100"></td><td><input type="number" id="h-tv" min="0" max="24" step="0.5" value="3" aria-label="Horas al día del televisor"></td></tr>
+                <tr data-id="otro"><td><input type="checkbox" id="u-otro" aria-label="Incluir otro equipo"></td><th scope="row"><label for="w-otro">Otro equipo (por ejemplo, un equipo médico)</label></th><td><input type="number" id="w-otro" min="0" max="5000" step="1" value="100"></td><td><input type="number" id="h-otro" min="0" max="24" step="0.5" value="8" aria-label="Horas al día de otro equipo"></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="campo" style="max-width:320px">
+            <label for="dias">Días de apagón que quiero cubrir</label>
+            <input type="number" id="dias" min="1" max="14" step="1" value="3" inputmode="numeric">
+            <p class="error" id="err-calc" aria-live="polite"></p>
+          </div>
+          <div><button type="submit" class="boton">Calcular</button></div>
+        </form>
+        <div class="resultado" id="resultado" aria-live="polite" hidden>
+          <p>Consumo diario estimado: <strong id="r-diario">0</strong> kWh</p>
+          <p>Energía para cubrir el apagón: <strong id="r-total">0</strong> kWh</p>
+          <p id="r-baterias"></p>
+          <div class="medidor" aria-hidden="true"><span id="r-medidor"></span></div>
+        </div>
+        <p class="ayuda" style="margin-top:1rem">Cálculo educativo: consumo (kWh) = potencia (W) × horas ÷ 1,000. Para usar de referencia, asumimos una batería de ejemplo de 5 kWh; las baterías reales vienen en distintos tamaños y su capacidad útil puede ser menor. Consulta a una compañía instaladora certificada antes de comprar.</p>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alt" id="contactos" aria-labelledby="titulo-contactos">
+      <div class="contenedor">
+        <p class="etiqueta">4. Contacta y comparte</p>
+        <h2 id="titulo-contactos">Haz que te escuchen</h2>
+        <div class="rejilla rejilla--3">
+          <article class="tarjeta">
+            <h3>Negociado de Energía</h3>
+            <p>Regula el servicio eléctrico y lleva los procesos sobre la política pública de energía.</p>
+            <p><a href="https://energia.pr.gov" target="_blank" rel="noopener noreferrer">Visitar energia.pr.gov (se abre en otra pestaña)</a></p>
+          </article>
+          <article class="tarjeta">
+            <h3>Senado de Puerto Rico</h3>
+            <p>Busca a tus senadores y escríbeles con tu mensaje.</p>
+            <p><a href="https://senado.pr.gov" target="_blank" rel="noopener noreferrer">Visitar senado.pr.gov (se abre en otra pestaña)</a></p>
+          </article>
+          <article class="tarjeta">
+            <h3>Cámara de Representantes</h3>
+            <p>Encuentra a tu representante de distrito o por acumulación.</p>
+            <p><a href="https://www.tucamarapr.org" target="_blank" rel="noopener noreferrer">Visitar tucamarapr.org (se abre en otra pestaña)</a></p>
+          </article>
+        </div>
+        <h3 style="margin-top:2.2rem">Comparte la causa</h3>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button type="button" class="boton" id="btn-compartir">Compartir esta página</button>
+          <a class="boton boton--borde" style="color:var(--texto)" id="enlace-wa" href="https://wa.me/?text=" target="_blank" rel="noopener noreferrer">Compartir por WhatsApp</a>
+        </div>
+        <p class="ayuda" id="estado-compartir" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <h2>Luz Propia PR</h2>
+          <p>Una página de incidencia para defender energía solar con baterías, en hogares y comunidades de Puerto Rico, y una luz más confiable para todos.</p>
+          <p>Proyecto académico del curso COMP2051 (Web Dev Client-Side), Inter American University of Puerto Rico. Autor/a: <strong>Alexis Joel Espaillat Feliciano</strong>.</p>
+        </div>
+        <div>
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema.html">El problema</a></li>
+            <li><a href="solucion.html">La solución</a></li>
+            <li><a href="actua.html">Actúa</a></li>
+            <li><a href="fuentes.html">Fuentes y acerca del proyecto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Para actuar ya</h2>
+          <ul>
+            <li><a href="actua.html#compromiso">Hacer mi compromiso</a></li>
+            <li><a href="actua.html#calculadora">Calcular mi batería</a></li>
+            <li><a href="actua.html#contactos">Contactar a las autoridades</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie__legal">© <span id="anio">2026</span> Luz Propia PR. Proyecto estudiantil sin fines de lucro y sin afiliación partidista. La información proviene de las fuentes oficiales y de prensa que se listan en la página de <a href="fuentes.html">Fuentes</a>.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="arriba" id="btn-arriba" aria-label="Volver al inicio de la página"><span aria-hidden="true">↑</span></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/efectos.js" defer></script>
+  <script src="js/peticion.js" defer></script>
+  <script src="js/calculadora.js" defer></script>
+</body>
+</html>

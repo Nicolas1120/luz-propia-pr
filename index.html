@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luz Propia PR | Energía solar con baterías para Puerto Rico</title>
+  <meta name="description" content="Luz Propia PR defiende energía solar con baterías en hogares y comunidades para que la luz en Puerto Rico no dependa de la suerte. Infórmate, calcula y actúa.">
+  <meta name="theme-color" content="#0b2545">
+  <meta property="og:title" content="Luz Propia PR | Energía solar con baterías para Puerto Rico">
+  <meta property="og:description" content="Luz Propia PR defiende energía solar con baterías en hogares y comunidades para que la luz en Puerto Rico no dependa de la suerte. Infórmate, calcula y actúa.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PR">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar la página (evita parpadeo) */
+    (function () {
+      document.documentElement.classList.add("con-js");
+      try {
+        var t = localStorage.getItem("lp-tema");
+        if (t) document.documentElement.setAttribute("data-tema", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="marca" href="index.html" aria-label="Luz Propia PR, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Luz Propia PR</span>
+      </a>
+      <nav aria-label="Navegación principal" class="herramientas">
+        <ul class="menu" id="menu-principal">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="problema.html">El problema</a></li>
+        <li><a href="solucion.html">La solución</a></li>
+        <li><a href="actua.html">Actúa</a></li>
+        <li><a href="fuentes.html">Fuentes</a></li>
+        </ul>
+        <button type="button" class="btn-icono" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro" title="Cambiar entre modo claro y oscuro">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="contenedor hero__rejilla">
+        <div>
+          <p class="etiqueta" style="color:#f2a900">Advocacy · Energía · Puerto Rico</p>
+          <h1 id="titulo-hero">Que la luz en Puerto Rico <span>no dependa de la suerte</span></h1>
+          <p>Después de María y de Fiona, ya sabemos lo que cuesta quedarnos a oscuras. Hay una alternativa: energía solar con baterías en casas y comunidades. Entiéndela, súmate y exige que se cumpla.</p>
+          <div class="hero__botones">
+            <a class="boton" href="actua.html#compromiso">Hacer mi compromiso</a>
+            <a class="boton boton--borde" href="problema.html">Entender el problema</a>
+          </div>
+        </div>
+        <div class="hero__imagen">
+          <img src="img/hero.svg" width="800" height="520" alt="Ilustración de una casa en Puerto Rico con paneles solares en el techo y una batería al lado, con el sol saliendo detrás de las montañas y una palma.">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-datos">
+      <div class="contenedor">
+        <p class="etiqueta">Por qué importa</p>
+        <h2 id="titulo-datos">Tres fechas que explican por qué hay que actuar</h2>
+        <div class="rejilla rejilla--3">
+          <article class="tarjeta aparece">
+            <p class="dato">2017</p>
+            <h3>El huracán María</h3>
+            <p>Dejó a la isla en el mayor apagón de la historia de Estados Unidos, según informó Reuters.</p>
+            <p class="fuente-corta">Fuente: Reuters (2022) · <a href="fuentes.html#fuentes-lista">ver fuentes</a></p>
+          </article>
+          <article class="tarjeta aparece">
+            <p class="dato">2022</p>
+            <h3>El huracán Fiona</h3>
+            <p>Toda la isla, cerca de 1.5 millones de clientes, se quedó sin servicio eléctrico, según el Centro Nacional de Huracanes.</p>
+            <p class="fuente-corta">Fuente: NOAA / National Hurricane Center · <a href="fuentes.html#fuentes-lista">ver fuentes</a></p>
+          </article>
+          <article class="tarjeta aparece">
+            <p class="dato">2050</p>
+            <h3>La meta que sigue vigente</h3>
+            <p>La política pública mantiene la meta de 100&nbsp;% de energía renovable para 2050, pero ya no tiene metas intermedias obligatorias.</p>
+            <p class="fuente-corta">Fuente: Negociado de Energía de PR · <a href="fuentes.html#fuentes-lista">ver fuentes</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alt" aria-labelledby="titulo-propuesta">
+      <div class="contenedor">
+        <p class="etiqueta">Nuestra propuesta</p>
+        <h2 id="titulo-propuesta">Tres cosas que Puerto Rico puede hacer</h2>
+        <p class="lead">No se trata de esperar a que alguien más lo resuelva. Se trata de que la energía limpia llegue a cada hogar y a cada comunidad.</p>
+        <div class="rejilla rejilla--3">
+          <article class="tarjeta aparece">
+            <div class="tarjeta__icono" aria-hidden="true">☀️</div>
+            <h3>Solar con batería en los hogares</h3>
+            <p>Un techo solar con batería puede mantener la nevera, las luces y el celular funcionando cuando la red se cae.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <div class="tarjeta__icono" aria-hidden="true">🏘️</div>
+            <h3>Energía en comunidad</h3>
+            <p>Sistemas comunitarios para centros de ayuda, escuelas y vecinos que no pueden pagar su propio sistema.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <div class="tarjeta__icono" aria-hidden="true">📊</div>
+            <h3>Metas claras y transparencia</h3>
+            <p>Metas intermedias medibles y un informe público del progreso, para poder cumplir lo prometido para 2050.</p>
+          </article>
+        </div>
+        <p style="margin-top:1.5rem"><a class="boton boton--borde" style="color:var(--texto)" href="solucion.html">Ver la propuesta completa</a></p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-pasos">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo puedes ayudar</p>
+        <h2 id="titulo-pasos">Tres pasos, diez minutos</h2>
+        <ol class="pasos">
+          <li class="aparece"><h3>Aprende</h3><p>Pon a prueba lo que sabes con el juego de mito o realidad y entiende cómo funciona la energía solar en un apagón.</p><a href="solucion.html#mito-realidad">Jugar mito o realidad</a></li>
+          <li class="aparece"><h3>Calcula</h3><p>Usa la calculadora para saber cuánta energía necesitas guardar para tus equipos esenciales.</p><a href="actua.html#calculadora">Abrir la calculadora</a></li>
+          <li class="aparece"><h3>Actúa</h3><p>Haz tu compromiso, redacta un mensaje para tu legislador o legisladora y comparte la causa.</p><a href="actua.html#compromiso">Hacer mi compromiso</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccion seccion--noche banner-accion" aria-labelledby="titulo-cierre">
+      <div class="contenedor">
+        <h2 id="titulo-cierre">La próxima tormenta no debería encontrarnos a oscuras</h2>
+        <p class="lead">Tu voz cuenta. Súmate hoy y ayúdanos a que más gente conozca esta alternativa.</p>
+        <p><a class="boton" href="actua.html#compromiso">Sumarme a la causa</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <h2>Luz Propia PR</h2>
+          <p>Una página de incidencia para defender energía solar con baterías, en hogares y comunidades de Puerto Rico, y una luz más confiable para todos.</p>
+          <p>Proyecto académico del curso COMP2051 (Web Dev Client-Side), Inter American University of Puerto Rico. Autor/a: <strong>Alexis Joel Espaillat Feliciano</strong>.</p>
+        </div>
+        <div>
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema.html">El problema</a></li>
+            <li><a href="solucion.html">La solución</a></li>
+            <li><a href="actua.html">Actúa</a></li>
+            <li><a href="fuentes.html">Fuentes y acerca del proyecto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Para actuar ya</h2>
+          <ul>
+            <li><a href="actua.html#compromiso">Hacer mi compromiso</a></li>
+            <li><a href="actua.html#calculadora">Calcular mi batería</a></li>
+            <li><a href="actua.html#contactos">Contactar a las autoridades</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie__legal">© <span id="anio">2026</span> Luz Propia PR. Proyecto estudiantil sin fines de lucro y sin afiliación partidista. La información proviene de las fuentes oficiales y de prensa que se listan en la página de <a href="fuentes.html">Fuentes</a>.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="arriba" id="btn-arriba" aria-label="Volver al inicio de la página"><span aria-hidden="true">↑</span></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/efectos.js" defer></script>
+</body>
+</html>

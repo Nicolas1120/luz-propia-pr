@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El problema: apagones y huracanes | Luz Propia PR</title>
+  <meta name="description" content="Línea de tiempo de los apagones en Puerto Rico desde el huracán María hasta hoy y lo que dice la política pública de energía renovable.">
+  <meta name="theme-color" content="#0b2545">
+  <meta property="og:title" content="El problema: apagones y huracanes | Luz Propia PR">
+  <meta property="og:description" content="Línea de tiempo de los apagones en Puerto Rico desde el huracán María hasta hoy y lo que dice la política pública de energía renovable.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PR">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar la página (evita parpadeo) */
+    (function () {
+      document.documentElement.classList.add("con-js");
+      try {
+        var t = localStorage.getItem("lp-tema");
+        if (t) document.documentElement.setAttribute("data-tema", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__interior">
+      <a class="marca" href="index.html" aria-label="Luz Propia PR, ir al inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span>Luz Propia PR</span>
+      </a>
+      <nav aria-label="Navegación principal" class="herramientas">
+        <ul class="menu" id="menu-principal">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="problema.html" aria-current="page">El problema</a></li>
+        <li><a href="solucion.html">La solución</a></li>
+        <li><a href="actua.html">Actúa</a></li>
+        <li><a href="fuentes.html">Fuentes</a></li>
+        </ul>
+        <button type="button" class="btn-icono" id="btn-tema" aria-pressed="false" aria-label="Activar modo oscuro" title="Cambiar entre modo claro y oscuro">
+          <span aria-hidden="true">🌙</span>
+        </button>
+        <button type="button" class="btn-icono btn-menu" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <div class="cabecera-pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / El problema</p>
+        <h1>Una red eléctrica que se cae cuando más la necesitamos</h1>
+        <p>Los apagones no son solo una molestia: afectan la comida, las medicinas, el trabajo y la seguridad de las familias.</p>
+      </div>
+    </div>
+
+    <section class="seccion" aria-labelledby="titulo-linea">
+      <div class="contenedor">
+        <p class="etiqueta">Línea de tiempo</p>
+        <h2 id="titulo-linea">Lo que ha pasado desde 2017</h2>
+        <p class="lead">Selecciona un año para ver qué ocurrió y por qué importa.</p>
+
+        <div class="tiempo" id="tiempo">
+          <div class="tiempo__lista" role="tablist" aria-label="Años importantes">
+            <button type="button" role="tab" id="tab-2017" aria-controls="panel-2017" aria-selected="true">2017<small>Huracán María</small></button>
+            <button type="button" role="tab" id="tab-2019" aria-controls="panel-2019" aria-selected="false" tabindex="-1">2019<small>Ley 17-2019</small></button>
+            <button type="button" role="tab" id="tab-2022" aria-controls="panel-2022" aria-selected="false" tabindex="-1">2022<small>Huracán Fiona</small></button>
+            <button type="button" role="tab" id="tab-2025" aria-controls="panel-2025" aria-selected="false" tabindex="-1">2025<small>Ley 1-2025</small></button>
+          </div>
+          <div>
+            <div class="tarjeta tiempo__panel" role="tabpanel" id="panel-2017" aria-labelledby="tab-2017" tabindex="0">
+              <h3>Septiembre de 2017: María</h3>
+              <p>El huracán María golpeó a Puerto Rico y provocó el mayor apagón de la historia de Estados Unidos, según describió Reuters. Muchísimas familias pasaron semanas y hasta meses sin luz.</p>
+              <p><strong>Por qué importa:</strong> mostró lo frágil que es depender de una red centralizada con líneas largas y expuestas a los vientos.</p>
+            </div>
+            <div class="tarjeta tiempo__panel" role="tabpanel" id="panel-2019" aria-labelledby="tab-2019" tabindex="0" hidden>
+              <h3>Abril de 2019: nace la política pública energética</h3>
+              <p>La Ley 17-2019 estableció la política pública energética de Puerto Rico. Fijó metas de energía renovable de 40&nbsp;% para 2025, 60&nbsp;% para 2040 y 100&nbsp;% para 2050, y una mejora de 30&nbsp;% en eficiencia energética para 2040.</p>
+              <p><strong>Por qué importa:</strong> es la promesa oficial de que el país iba a caminar hacia una energía más limpia, resiliente y descentralizada.</p>
+            </div>
+            <div class="tarjeta tiempo__panel" role="tabpanel" id="panel-2022" aria-labelledby="tab-2022" tabindex="0" hidden>
+              <h3>Septiembre de 2022: Fiona</h3>
+              <p>El 18 de septiembre de 2022 el huracán Fiona dejó sin servicio a toda la isla, unos 1.5 millones de clientes, según el Centro Nacional de Huracanes. También hubo más de 760,000 clientes con interrupciones en el servicio de agua.</p>
+              <p><strong>Por qué importa:</strong> cinco años después de María, un huracán de categoría 1 volvió a apagar todo el país.</p>
+            </div>
+            <div class="tarjeta tiempo__panel" role="tabpanel" id="panel-2025" aria-labelledby="tab-2025" tabindex="0" hidden>
+              <h3>Marzo de 2025: se eliminan las metas intermedias</h3>
+              <p>La Ley 1-2025 enmendó la Ley 17-2019 y eliminó las metas intermedias de 40&nbsp;% para 2025 y 60&nbsp;% para 2040. Mantuvo la meta de 100&nbsp;% de energía renovable para 2050.</p>
+              <p><strong>Por qué importa:</strong> sin metas en el camino, es más difícil medir si de verdad vamos a llegar a 2050. En su informe de cumplimiento de 2026, LUMA señaló que actualmente no hay un requisito anual de cartera renovable aplicable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alt" aria-labelledby="titulo-familia">
+      <div class="contenedor">
+        <p class="etiqueta">En la vida real</p>
+        <h2 id="titulo-familia">Qué significa un apagón largo para una familia</h2>
+        <div class="rejilla rejilla--2">
+          <article class="tarjeta aparece">
+            <h3>La comida y las medicinas</h3>
+            <p>Sin nevera, la comida se daña y las medicinas que necesitan frío se pierden. Mucha gente tiene que gastar dinero extra en hielo y en comer fuera.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <h3>La salud y el cuidado</h3>
+            <p>Hay personas que dependen de equipos que usan electricidad. Para ellas, una batería puede ser cuestión de seguridad.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <h3>El trabajo y el estudio</h3>
+            <p>Sin luz no hay internet ni se puede cargar el celular o la computadora. Se pierden días de clases y de ingresos.</p>
+          </article>
+          <article class="tarjeta aparece">
+            <h3>La comunidad</h3>
+            <p>Cuando se cae la red, los centros comunitarios y las escuelas que podrían ayudar también se quedan sin servicio.</p>
+          </article>
+        </div>
+        <p style="margin-top:2rem"><a class="boton" href="solucion.html">Ver qué podemos hacer</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__rejilla">
+        <div>
+          <h2>Luz Propia PR</h2>
+          <p>Una página de incidencia para defender energía solar con baterías, en hogares y comunidades de Puerto Rico, y una luz más confiable para todos.</p>
+          <p>Proyecto académico del curso COMP2051 (Web Dev Client-Side), Inter American University of Puerto Rico. Autor/a: <strong>Alexis Joel Espaillat Feliciano</strong>.</p>
+        </div>
+        <div>
+          <h2>Navegación</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="problema.html">El problema</a></li>
+            <li><a href="solucion.html">La solución</a></li>
+            <li><a href="actua.html">Actúa</a></li>
+            <li><a href="fuentes.html">Fuentes y acerca del proyecto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Para actuar ya</h2>
+          <ul>
+            <li><a href="actua.html#compromiso">Hacer mi compromiso</a></li>
+            <li><a href="actua.html#calculadora">Calcular mi batería</a></li>
+            <li><a href="actua.html#contactos">Contactar a las autoridades</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie__legal">© <span id="anio">2026</span> Luz Propia PR. Proyecto estudiantil sin fines de lucro y sin afiliación partidista. La información proviene de las fuentes oficiales y de prensa que se listan en la página de <a href="fuentes.html">Fuentes</a>.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="arriba" id="btn-arriba" aria-label="Volver al inicio de la página"><span aria-hidden="true">↑</span></button>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/efectos.js" defer></script>
+  <script src="js/linea-tiempo.js" defer></script>
+</body>
+</html>
